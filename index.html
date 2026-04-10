@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magic Garden Tracker</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Supabase (loaded before app) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/plants.css">
+  <link rel="stylesheet" href="css/pets.css">
+  <link rel="stylesheet" href="css/profits.css">
+</head>
+<body>
+
+  <div class="app-shell">
+
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>🌿</span> Magic Garden
+      </div>
+      <ul class="sidebar-nav">
+        <li><a href="#plants" data-page="plants"><span class="nav-icon">🌱</span> Plants</a></li>
+        <li><a href="#pets" data-page="pets"><span class="nav-icon">🐾</span> Pets</a></li>
+        <li><a href="#profits" data-page="profits"><span class="nav-icon">💰</span> Profits</a></li>
+        <li><a href="https://YOUR_STOCK_TRACKER_URL" target="_blank"><span class="nav-icon">📊</span> Stock Tracker ↗</a></li>
+      </ul>
+    </aside>
+
+    <!-- Mobile Bottom Nav -->
+    <nav class="bottom-nav">
+      <a href="#plants" data-page="plants"><span class="nav-icon">🌱</span>Plants</a>
+      <a href="#pets" data-page="pets"><span class="nav-icon">🐾</span>Pets</a>
+      <a href="#profits" data-page="profits"><span class="nav-icon">💰</span>Profits</a>
+      <a href="https://YOUR_STOCK_TRACKER_URL" target="_blank"><span class="nav-icon">📊</span>Stocks</a>
+    </nav>
+
+    <!-- Page Content -->
+    <main id="content"></main>
+
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
